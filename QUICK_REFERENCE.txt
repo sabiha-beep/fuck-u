@@ -1,0 +1,305 @@
+================================================================================
+HIVE DATA WAREHOUSE - QUICK REFERENCE CARD
+================================================================================
+
+ESSENTIAL COMMANDS
+==================
+
+Start Services:
+  start-dfs.sh
+  start-yarn.sh
+  hive
+
+Verify Services:
+  jps                  # Should show: NameNode, DataNode, ResourceManager
+
+HDFS Commands:
+  hdfs dfs -mkdir -p /user/hive/warehouse/ecommerce_dw.db/data
+  hdfs dfs -put data_customers.csv /user/hive/warehouse/ecommerce_dw.db/data/
+  hdfs dfs -ls /user/hive/warehouse/ecommerce_dw.db/data/
+
+Hive Basics:
+  SHOW DATABASES;
+  USE ecommerce_dw;
+  SHOW TABLES;
+  DESCRIBE customers;
+
+Execute SQL File:
+  SOURCE /path/to/hive_schema.sql;
+
+================================================================================
+EXECUTION CHECKLIST
+===================
+
+Phase 1: Setup
+□ Files transferred to VM
+□ Hadoop services started
+□ Hive launched
+
+Phase 2: Create
+□ hive_schema.sql executed
+□ Tables verified (SHOW TABLES)
+□ Structures checked (DESCRIBE)
+
+Phase 3: Load
+□ CSV files uploaded to HDFS
+□ load_data.sql executed
+□ Counts verified (60 total)
+
+Phase 4: Query
+□ All 8 queries executed
+□ Screenshots captured
+□ Results documented
+
+Phase 5: Verify
+□ Hive version captured
+□ Environment proven
+□ VM details visible
+
+================================================================================
+FILE LOCATIONS (Update for your VM)
+====================================
+
+Local files: /home/your_username/hive_assignment/
+HDFS data: /user/hive/warehouse/ecommerce_dw.db/data/
+
+================================================================================
+RECORD COUNTS (For Verification)
+=================================
+
+customers: 20 records
+products:  15 records
+orders:    25 records
+TOTAL:     60 records
+
+================================================================================
+KEY QUERIES AT A GLANCE
+=======================
+
+Q1: Revenue by Category          → GROUP BY category
+Q2: Top 5 Customers               → ORDER BY ... LIMIT 5
+Q3: Product Performance           → LEFT JOIN, HAVING
+Q4: Monthly Trends                → YEAR(), MONTH()
+Q5: Customer Segmentation         → GROUP BY segment
+Q6: Payment by Country            → GROUP BY country, payment_method
+Q7: Order Status Distribution     → Subquery, percentage
+Q8: Low Stock Alert               → CASE WHEN
+
+================================================================================
+SCREENSHOT POINTS
+=================
+
+Must capture:
+✓ Hive prompt (hive>)
+✓ Database name visible
+✓ Complete query output
+✓ VM hostname/environment
+✓ Version information
+
+Avoid:
+✗ Cropped output
+✗ Missing context
+✗ No environment proof
+✗ Partial results
+
+================================================================================
+COMMON ERRORS & FIXES
+=====================
+
+Error: "Table not found"
+Fix: USE ecommerce_dw;
+
+Error: "No data returned"
+Fix: SELECT COUNT(*) FROM table_name;
+
+Error: "File not found"
+Fix: Verify HDFS path with hdfs dfs -ls
+
+Error: "Permission denied"
+Fix: Check file permissions, use sudo if needed
+
+Error: "Parse error"
+Fix: Check query syntax, missing semicolons
+
+================================================================================
+VALIDATION QUERIES
+==================
+
+-- Verify database
+SHOW DATABASES;
+USE ecommerce_dw;
+
+-- Verify tables
+SHOW TABLES;
+
+-- Verify data
+SELECT COUNT(*) FROM customers;  -- Expect: 20
+SELECT COUNT(*) FROM products;   -- Expect: 15
+SELECT COUNT(*) FROM orders;     -- Expect: 25
+
+-- Verify relationships
+SELECT COUNT(*) FROM orders o
+JOIN customers c ON o.customer_id = c.customer_id;  -- Expect: 25
+
+SELECT COUNT(*) FROM orders o
+JOIN products p ON o.product_id = p.product_id;     -- Expect: 25
+
+-- Sample data check
+SELECT * FROM customers LIMIT 3;
+SELECT * FROM products LIMIT 3;
+SELECT * FROM orders LIMIT 3;
+
+================================================================================
+EXPECTED OUTPUT SAMPLES
+=======================
+
+Query 1 Output (Revenue by Category):
+category    | total_orders | total_units_sold | total_revenue
+Electronics | ~15          | ~22             | ~8000-9000
+Furniture   | ~6           | ~9              | ~2000-3000
+Accessories | ~3           | ~12             | ~400-600
+
+Query 2 Output (Top 5 Customers):
+Top customers will be from Premium/Gold segments
+Total spending range: $1000-$1600
+
+Query 7 Output (Order Status):
+Delivered:  ~17 orders (68%)
+Shipped:    ~4 orders  (16%)
+Processing: ~2 orders  (8%)
+Cancelled:  ~2 orders  (8%)
+
+================================================================================
+WORD COUNT GUIDE
+================
+
+Target: 600 words ±10% = 540-660 words
+
+IMPLEMENTATION_GUIDE.md breakdown:
+- Overview: 100 words
+- Table Design: 120 words
+- Implementation: 150 words
+- Queries: 230 words
+TOTAL: ~600 words ✓
+
+================================================================================
+MARKING BREAKDOWN
+=================
+
+Table Design:        5 marks  (3 design + 2 description)
+Building Tables:    15 marks  (5+5+5)
+Populating Tables:  15 marks  (5+5+5)
+Query Design:       15 marks  (5+5+5)
+TOTAL:              50 marks
+
+================================================================================
+TIME ESTIMATE
+=============
+
+Setup & file transfer:    15 minutes
+Table creation:           10 minutes
+Data loading:             10 minutes
+Query execution:          20 minutes
+Screenshot capture:       15 minutes
+Documentation:            20 minutes
+TOTAL:                    ~90 minutes
+
+================================================================================
+FINAL CHECKS BEFORE SUBMISSION
+==============================
+
+Documentation:
+□ Word count 540-660 words
+□ All sections complete
+□ Clear explanations
+
+Evidence:
+□ Minimum 15 screenshots
+□ All queries shown
+□ Environment visible
+□ Hive prompt in shots
+
+Technical:
+□ 60 records total
+□ 8 queries executed
+□ All tables created
+□ Data loaded successfully
+
+Quality:
+□ Screenshots clear
+□ No cropped output
+□ Readable text
+□ Proper labeling
+
+================================================================================
+USEFUL HIVE COMMANDS
+====================
+
+Show version:
+  SELECT version();
+
+Show current database:
+  SELECT current_database();
+
+Show table info:
+  SHOW CREATE TABLE customers;
+
+Clear screen (if supported):
+  !clear;
+
+Exit Hive:
+  exit;
+  quit;
+
+Execute system command from Hive:
+  !hostname;
+  !whoami;
+
+================================================================================
+TIPS FOR SUCCESS
+================
+
+1. Test each query individually before screenshots
+2. Keep terminal window full-screen for readability
+3. Ensure Hive prompt (hive>) is visible in all shots
+4. Capture complete output (scroll if needed)
+5. Document any variations from expected results
+6. Keep original CSV files as backup
+7. Test the entire workflow once before final execution
+8. Take extra screenshots - better to have more than needed
+9. Verify all file paths are correct for your VM
+10. Double-check word count before submission
+
+================================================================================
+EMERGENCY RECOVERY
+==================
+
+If tables corrupted:
+  DROP TABLE IF EXISTS customers;
+  DROP TABLE IF EXISTS products;
+  DROP TABLE IF EXISTS orders;
+  -- Then re-run hive_schema.sql
+
+If data loading fails:
+  TRUNCATE TABLE customers;
+  -- Then reload data
+
+If stuck:
+  1. Exit Hive (exit;)
+  2. Restart Hive (hive)
+  3. USE ecommerce_dw;
+  4. Continue from last successful step
+
+================================================================================
+CONTACT INFORMATION
+===================
+
+Files created: October 23, 2025
+Total deliverables: 10 files
+Ready for execution: Yes
+Tested: Syntax validated
+Complexity: Assignment grade level
+
+All files are complete and ready for your Hadoop VM!
+
+================================================================================
