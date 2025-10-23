@@ -1,0 +1,61 @@
+customer_id,first_name,last_name,email,phone,city,state,country,registration_date,customer_tier,total_spent
+1,Edward,Davis,edward.davis@gmail.com,792-858-9935,Los Angeles,CA,USA,2024-07-31,Bronze,69.77
+2,Emily,Nguyen,emily.nguyen@company.com,716-127-4257,Memphis,TN,USA,2023-11-25,Bronze,109.32
+3,Dorothy,Adams,dorothy.adams@hotmail.com,928-990-1106,Oakland,CA,USA,2025-05-04,Silver,1173.81
+4,Jeffrey,Hernandez,jeffrey.hernandez@hotmail.com,204-194-7224,Oakland,CA,USA,2024-12-29,Bronze,77.74
+5,Robert,Thompson,robert.thompson@outlook.com,649-227-7201,Nashville,TN,USA,2025-07-03,Bronze,21.73
+6,Emily,Scott,emily.scott@company.com,296-821-2139,Denver,CO,USA,2025-07-28,Silver,1792.56
+7,Michael,Nelson,michael.nelson@gmail.com,489-384-8428,Charlotte,NC,USA,2024-08-15,Platinum,17829.77
+8,Edward,White,edward.white@gmail.com,723-750-3803,Austin,TX,USA,2024-11-06,Bronze,335.09
+9,Kevin,Campbell,kevin.campbell@company.com,324-801-6313,San Francisco,CA,USA,2024-04-08,Silver,904.92
+10,Nancy,Roberts,nancy.roberts@outlook.com,374-167-4456,Houston,TX,USA,2024-06-14,Gold,4415.14
+11,Brian,Rivera,brian.rivera@outlook.com,246-371-3287,Boston,MA,USA,2024-05-28,Silver,1093.45
+12,Lisa,Mitchell,lisa.mitchell@company.com,508-470-4593,Mesa,AZ,USA,2025-04-27,Bronze,292.29
+13,William,Allen,william.allen@yahoo.com,742-263-7916,Albuquerque,NM,USA,2024-01-25,Gold,4583.31
+14,George,Jones,george.jones@hotmail.com,666-981-1188,Oklahoma City,OK,USA,2024-11-17,Silver,1202.07
+15,Deborah,Campbell,deborah.campbell@hotmail.com,214-400-8123,San Diego,CA,USA,2025-09-21,Gold,4252.63
+16,James,Robinson,james.robinson@company.com,208-991-5889,New York,NY,USA,2024-07-19,Platinum,16429.43
+17,Edward,Allen,edward.allen@company.com,897-643-1009,Long Beach,CA,USA,2024-05-14,Bronze,381.26
+18,George,Lee,george.lee@hotmail.com,345-159-4946,Albuquerque,NM,USA,2023-11-12,Bronze,181.49
+19,Brian,Garcia,brian.garcia@company.com,884-228-3103,Philadelphia,PA,USA,2025-03-04,Gold,4933.95
+20,Ronald,Walker,ronald.walker@outlook.com,316-652-4295,Mesa,AZ,USA,2024-04-10,Bronze,436.22
+21,Dorothy,Martin,dorothy.martin@company.com,562-223-5061,Portland,OR,USA,2025-09-10,Silver,1157.15
+22,Daniel,Jones,daniel.jones@yahoo.com,107-172-1964,El Paso,TX,USA,2023-11-14,Silver,845.17
+23,Daniel,Jones,daniel.jones@outlook.com,319-652-3167,Chicago,IL,USA,2024-09-26,Bronze,119.0
+24,Jason,Torres,jason.torres@outlook.com,294-196-2588,Kansas City,MO,USA,2025-02-19,Bronze,236.49
+25,Ronald,Ramirez,ronald.ramirez@gmail.com,789-769-2612,Nashville,TN,USA,2024-12-30,Silver,1795.76
+26,Sarah,Sanchez,sarah.sanchez@yahoo.com,294-649-8350,Tulsa,OK,USA,2024-10-05,Gold,2327.81
+27,William,Ramirez,william.ramirez@gmail.com,553-927-2604,Jacksonville,FL,USA,2024-08-04,Silver,1811.73
+28,Sarah,Adams,sarah.adams@yahoo.com,270-516-8956,Sacramento,CA,USA,2023-11-08,Platinum,18895.5
+29,Joshua,Wilson,joshua.wilson@outlook.com,371-902-8454,Portland,OR,USA,2023-12-23,Bronze,1.08
+30,Anthony,Ramirez,anthony.ramirez@yahoo.com,403-322-1958,Oakland,CA,USA,2025-05-15,Silver,1230.01
+31,Laura,Mitchell,laura.mitchell@company.com,588-614-9701,Sacramento,CA,USA,2023-12-25,Gold,2171.5
+32,James,Brown,james.brown@gmail.com,791-982-4853,Tucson,AZ,USA,2024-01-14,Gold,2205.56
+33,Sandra,Davis,sandra.davis@gmail.com,529-773-9565,Kansas City,MO,USA,2024-07-02,Silver,559.61
+34,Mark,Taylor,mark.taylor@outlook.com,234-787-5915,Columbus,OH,USA,2025-09-08,Gold,2716.06
+35,Carol,Lee,carol.lee@company.com,202-175-9808,Tampa,FL,USA,2024-01-06,Bronze,310.58
+36,Jennifer,Allen,jennifer.allen@yahoo.com,478-391-3584,Indianapolis,IN,USA,2024-03-07,Platinum,18212.96
+37,Andrew,Wright,andrew.wright@company.com,108-783-5905,Minneapolis,MN,USA,2024-08-28,Silver,1980.85
+38,Ronald,Miller,ronald.miller@company.com,259-378-5616,Dallas,TX,USA,2024-07-20,Bronze,53.52
+39,George,Wilson,george.wilson@hotmail.com,617-600-5114,Minneapolis,MN,USA,2024-10-09,Bronze,317.12
+40,Sarah,Garcia,sarah.garcia@hotmail.com,889-233-5291,Raleigh,NC,USA,2024-12-30,Gold,2132.26
+41,James,Mitchell,james.mitchell@gmail.com,177-807-3442,Louisville,KY,USA,2025-05-10,Gold,3682.72
+42,Kevin,Williams,kevin.williams@gmail.com,415-473-1653,Detroit,MI,USA,2025-06-11,Silver,1144.68
+43,Donald,Wilson,donald.wilson@company.com,995-516-3532,Omaha,NE,USA,2024-07-05,Silver,1030.52
+44,Lisa,Hernandez,lisa.hernandez@hotmail.com,901-521-5065,Cleveland,OH,USA,2024-04-22,Gold,2074.36
+45,Nancy,Hernandez,nancy.hernandez@outlook.com,327-304-8541,Wichita,KS,USA,2025-10-11,Bronze,436.08
+46,Donald,Martin,donald.martin@outlook.com,436-385-2137,Wichita,KS,USA,2024-06-13,Bronze,330.02
+47,Nancy,Moore,nancy.moore@company.com,439-128-2889,Nashville,TN,USA,2025-08-10,Silver,1519.28
+48,Matthew,Lopez,matthew.lopez@hotmail.com,846-905-6139,Atlanta,GA,USA,2024-07-21,Bronze,298.29
+49,Donna,Hill,donna.hill@hotmail.com,145-825-8144,Tucson,AZ,USA,2024-02-19,Bronze,288.29
+50,John,King,john.king@yahoo.com,472-541-2146,Cleveland,OH,USA,2025-04-27,Silver,1910.39
+51,Ronald,Perez,ronald.perez@hotmail.com,619-416-7691,Colorado Springs,CO,USA,2024-09-09,Silver,686.94
+52,Mark,Sanchez,mark.sanchez@outlook.com,793-866-3851,Oakland,CA,USA,2024-08-21,Silver,787.76
+53,Sarah,Torres,sarah.torres@hotmail.com,315-540-6279,Washington,DC,USA,2024-12-12,Silver,500.61
+54,Carol,Lewis,carol.lewis@yahoo.com,774-186-5649,Louisville,KY,USA,2025-09-14,Bronze,236.59
+55,Kenneth,Nelson,kenneth.nelson@yahoo.com,788-417-4680,Raleigh,NC,USA,2025-07-19,Bronze,409.21
+56,Christopher,Martinez,christopher.martinez@gmail.com,566-524-4185,Los Angeles,CA,USA,2023-12-10,Bronze,237.57
+57,Dorothy,Hall,dorothy.hall@gmail.com,868-981-2746,Oklahoma City,OK,USA,2025-03-13,Bronze,73.79
+58,Nancy,Ramirez,nancy.ramirez@outlook.com,151-670-5082,Charlotte,NC,USA,2024-04-21,Gold,4087.74
+59,Jessica,Robinson,jessica.robinson@company.com,424-873-8251,Dallas,TX,USA,2025-02-10,Silver,1981.84
+60,Sarah,Campbell,sarah.campbell@yahoo.com,861-982-8777,Tucson,AZ,USA,2025-01-02,Gold,3643.62
