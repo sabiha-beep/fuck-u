@@ -1,0 +1,56 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,discount_percent,shipping_cost,order_status,payment_method
+1,1,1,2023-01-15,1,999.99,5.00,0.00,Delivered,Credit Card
+2,2,3,2023-01-16,1,1199.99,0.00,25.99,Delivered,PayPal
+3,3,7,2023-01-17,2,150.00,10.00,15.99,Delivered,Debit Card
+4,1,5,2023-01-18,1,349.99,0.00,0.00,Delivered,Credit Card
+5,4,11,2023-01-19,1,79.99,15.00,12.99,Delivered,Credit Card
+6,5,2,2023-01-20,1,899.99,0.00,0.00,Delivered,PayPal
+7,6,9,2023-01-21,3,89.99,20.00,19.99,Delivered,Credit Card
+8,2,6,2023-01-22,1,249.99,0.00,0.00,Delivered,Apple Pay
+9,7,4,2023-01-23,1,1099.99,5.00,29.99,Delivered,Credit Card
+10,8,15,2023-01-24,2,149.99,0.00,9.99,Delivered,Debit Card
+11,3,12,2023-01-25,1,749.99,10.00,39.99,Delivered,Credit Card
+12,9,8,2023-01-26,1,180.00,0.00,12.99,Delivered,PayPal
+13,10,19,2023-01-27,1,499.99,0.00,0.00,Processing,Credit Card
+14,4,16,2023-01-28,1,399.99,5.00,0.00,Shipped,Credit Card
+15,11,13,2023-01-29,1,379.99,0.00,24.99,Delivered,Debit Card
+16,12,10,2023-01-30,1,299.99,15.00,18.99,Delivered,Credit Card
+17,5,17,2023-02-01,1,3899.99,0.00,49.99,Delivered,PayPal
+18,13,20,2023-02-02,1,499.99,10.00,0.00,Delivered,Credit Card
+19,14,14,2023-02-03,2,199.99,0.00,16.99,Delivered,Apple Pay
+20,6,18,2023-02-04,1,499.99,5.00,22.99,Delivered,Credit Card
+21,15,1,2023-02-05,1,999.99,0.00,0.00,Delivered,Credit Card
+22,7,3,2023-02-06,1,1199.99,10.00,25.99,Delivered,PayPal
+23,16,7,2023-02-07,1,150.00,0.00,15.99,Delivered,Debit Card
+24,8,5,2023-02-08,1,349.99,5.00,0.00,Delivered,Credit Card
+25,17,11,2023-02-09,2,79.99,20.00,12.99,Delivered,Credit Card
+26,9,2,2023-02-10,1,899.99,0.00,0.00,Delivered,PayPal
+27,18,9,2023-02-11,1,89.99,0.00,19.99,Delivered,Apple Pay
+28,10,6,2023-02-12,2,249.99,10.00,0.00,Delivered,Credit Card
+29,19,4,2023-02-13,1,1099.99,0.00,29.99,Delivered,Debit Card
+30,11,15,2023-02-14,1,149.99,15.00,9.99,Delivered,Credit Card
+31,20,12,2023-02-15,1,749.99,5.00,39.99,Delivered,PayPal
+32,1,8,2023-02-16,2,180.00,0.00,12.99,Delivered,Credit Card
+33,12,19,2023-02-17,1,499.99,10.00,0.00,Delivered,Credit Card
+34,2,16,2023-02-18,1,399.99,0.00,0.00,Delivered,Apple Pay
+35,13,13,2023-02-19,1,379.99,5.00,24.99,Delivered,Debit Card
+36,3,10,2023-02-20,2,299.99,20.00,18.99,Delivered,Credit Card
+37,14,17,2023-02-21,1,3899.99,0.00,49.99,Processing,PayPal
+38,4,20,2023-02-22,1,499.99,15.00,0.00,Shipped,Credit Card
+39,15,14,2023-02-23,1,199.99,0.00,16.99,Delivered,Credit Card
+40,5,18,2023-02-24,1,499.99,10.00,22.99,Delivered,Debit Card
+41,16,1,2023-02-25,1,999.99,5.00,0.00,Delivered,PayPal
+42,6,3,2023-02-26,1,1199.99,0.00,25.99,Delivered,Credit Card
+43,17,7,2023-02-27,3,150.00,15.00,15.99,Delivered,Apple Pay
+44,7,5,2023-02-28,1,349.99,0.00,0.00,Delivered,Credit Card
+45,18,11,2023-03-01,1,79.99,10.00,12.99,Delivered,Debit Card
+46,8,2,2023-03-02,1,899.99,5.00,0.00,Delivered,PayPal
+47,19,9,2023-03-03,2,89.99,25.00,19.99,Delivered,Credit Card
+48,9,6,2023-03-04,1,249.99,0.00,0.00,Delivered,Apple Pay
+49,20,4,2023-03-05,1,1099.99,10.00,29.99,Delivered,Credit Card
+50,10,15,2023-03-06,2,149.99,5.00,9.99,Delivered,Debit Card
+51,11,12,2023-03-07,1,749.99,0.00,39.99,Cancelled,Credit Card
+52,1,8,2023-03-08,1,180.00,20.00,12.99,Delivered,PayPal
+53,12,19,2023-03-09,1,499.99,0.00,0.00,Delivered,Credit Card
+54,2,16,2023-03-10,1,399.99,15.00,0.00,Delivered,Apple Pay
+55,13,13,2023-03-11,1,379.99,0.00,24.99,Processing,Debit Card
