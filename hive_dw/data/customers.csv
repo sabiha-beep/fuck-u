@@ -1,0 +1,31 @@
+customer_id,first_name,last_name,email,phone,city,state,country,signup_date
+1,Uma,Brown,uma.brown1@example.com,555-859-5506,New York,NY,USA,2023-07-30
+2,Hannah,Jones,hannah.jones2@example.com,555-204-9935,Sydney,NSW,Australia,2023-10-19
+3,Sam,Thomas,sam.thomas3@example.com,555-130-2535,New York,NY,USA,2023-08-13
+4,Hannah,Martin,hannah.martin4@example.com,555-127-4257,Vancouver,BC,Canada,2022-12-01
+5,Uma,Gonzalez,uma.gonzalez5@example.com,555-529-4611,Toronto,ON,Canada,2023-04-17
+6,Sam,Rodriguez,sam.rodriguez6@example.com,555-990-1106,Melbourne,VIC,Australia,2023-09-12
+7,Wendy,Thomas,wendy.thomas7@example.com,555-384-3547,London,ENG,UK,2023-08-14
+8,Yara,Martinez,yara.martinez8@example.com,555-194-7224,Los Angeles,CA,USA,2023-10-14
+9,Laura,Anderson,laura.anderson9@example.com,555-370-1711,Vancouver,BC,Canada,2023-04-11
+10,Rita,Brown,rita.brown10@example.com,555-180-5803,Manchester,ENG,UK,2023-01-15
+11,Tina,Anderson,tina.anderson11@example.com,555-296-2139,Vancouver,BC,Canada,2023-11-09
+12,Victor,Garcia,victor.garcia12@example.com,555-396-2307,Melbourne,VIC,Australia,2023-08-05
+13,Mia,Brown,mia.brown13@example.com,555-384-8428,Manchester,ENG,UK,2023-01-11
+14,Noah,Anderson,noah.anderson14@example.com,555-479-6820,Chicago,IL,USA,2023-08-17
+15,Victor,Rodriguez,victor.rodriguez15@example.com,555-799-2169,Sydney,NSW,Australia,2023-01-25
+16,Uma,Miller,uma.miller16@example.com,555-846-5010,Toronto,ON,Canada,2023-09-10
+17,Oscar,Taylor,oscar.taylor17@example.com,555-755-4598,Phoenix,AZ,USA,2022-12-17
+18,Kevin,Clark,kevin.clark18@example.com,555-157-4752,Melbourne,VIC,Australia,2023-11-16
+19,Zane,Martinez,zane.martinez19@example.com,555-374-2084,Manchester,ENG,UK,2023-08-16
+20,Ava,Thompson,ava.thompson20@example.com,555-422-4483,Sydney,NSW,Australia,2023-01-01
+21,Paula,Taylor,paula.taylor21@example.com,555-569-3340,Montreal,QC,Canada,2023-07-20
+22,Ethan,Garcia,ethan.garcia22@example.com,555-674-9830,Sydney,NSW,Australia,2023-07-21
+23,Xavier,Thompson,xavier.thompson23@example.com,555-697-7543,Manchester,ENG,UK,2023-05-31
+24,Hannah,Jones,hannah.jones24@example.com,555-605-2489,Toronto,ON,Canada,2023-11-08
+25,Mia,Brown,mia.brown25@example.com,555-742-3621,Chicago,IL,USA,2022-12-19
+26,Nina,White,nina.white26@example.com,555-494-7252,Los Angeles,CA,USA,2023-01-31
+27,Oscar,Martin,oscar.martin27@example.com,555-666-1188,Phoenix,AZ,USA,2022-12-19
+28,Xavier,Brown,xavier.brown28@example.com,555-649-5371,Montreal,QC,Canada,2023-01-08
+29,Kevin,Brown,kevin.brown29@example.com,555-545-3591,Phoenix,AZ,USA,2023-04-14
+30,Alice,Harris,alice.harris30@example.com,555-369-9201,Sydney,NSW,Australia,2023-09-02

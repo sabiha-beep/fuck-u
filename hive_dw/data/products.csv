@@ -1,0 +1,41 @@
+product_id,product_name,category,brand,price,active
+1,CasaPro Smartwatch,Home,CasaPro,1010.79,true
+2,Athletica Sofa Cover,Sports,Athletica,916.20,true
+3,Innotech Sneakers,Electronics,Innotech,28.27,true
+4,Penguin Blender,Books,Penguin,292.84,true
+5,Homely Sneakers,Home,Homely,980.15,true
+6,GlowLab Dress,Beauty,GlowLab,1136.48,true
+7,FreshCo Gaming Mouse,Grocery,FreshCo,907.54,true
+8,Harper Sofa Cover,Books,Harper,528.53,true
+9,Homely Coffee Beans,Home,Homely,81.51,false
+10,Peak Coffee Beans,Sports,Peak,13.59,true
+11,Globex Vacuum Cleaner,Electronics,Globex,1086.98,true
+12,CasaPro T-Shirt,Home,CasaPro,337.78,true
+13,Belle Water Bottle,Beauty,Belle,693.57,true
+14,UrbanWear Board Game,Clothing,UrbanWear,117.72,true
+15,FunWorks Tennis Racket,Toys,FunWorks,563.09,true
+16,Homely Dumbbells,Home,Homely,875.22,true
+17,Homely Board Game,Home,Homely,232.30,true
+18,FreshCo Jacket,Grocery,FreshCo,557.84,true
+19,NestCo Backpack,Home,NestCo,122.00,true
+20,Acme T-Shirt,Electronics,Acme,203.74,true
+21,ProFit Blender,Sports,ProFit,201.74,false
+22,GreenFarm Tea Pack,Grocery,GreenFarm,345.87,true
+23,StyleX Board Game,Clothing,StyleX,359.57,true
+24,Innotech Blender,Electronics,Innotech,64.92,true
+25,GlowLab Tripod,Beauty,GlowLab,100.73,true
+26,CasaPro T-Shirt,Home,CasaPro,487.51,true
+27,Peak Hair Dryer,Sports,Peak,52.49,true
+28,FunWorks Chocolate,Toys,FunWorks,805.32,true
+29,Harper Yoga Mat,Books,Harper,807.67,true
+30,PlayTime Smartphone,Toys,PlayTime,552.65,true
+31,Homely Gaming Mouse,Home,Homely,259.72,true
+32,PlayTime T-Shirt,Toys,PlayTime,446.58,true
+33,Orion Earbuds,Books,Orion,14.35,true
+34,Orion Shampoo,Books,Orion,1127.02,true
+35,Homely Backpack,Home,Homely,190.76,true
+36,Peak Microwave,Sports,Peak,248.30,true
+37,Orion Sneakers,Books,Orion,305.09,true
+38,Acme Notebook,Electronics,Acme,996.07,false
+39,PlayTime Jeans,Toys,PlayTime,198.09,true
+40,Daily Smartphone,Grocery,Daily,138.69,true
