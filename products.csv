@@ -1,0 +1,51 @@
+product_id,product_name,category,subcategory,brand,price,cost,stock_quantity,is_active,created_date
+1,Coca-Cola Educational 596,Toys,Educational,Coca-Cola,841.46,406.59,398,True,2025-07-16
+2,Adidas Children's Books 653,Books,Children's Books,Adidas,716.41,336.96,171,True,2025-04-04
+3,Mercedes Kitchen 524,Home & Garden,Kitchen,Mercedes,389.2,173.52,109,False,2024-11-24
+4,Hasbro Bath & Body 888,Beauty,Bath & Body,Hasbro,421.62,194.81,215,True,2025-05-10
+5,Nike Maintenance 651,Automotive,Maintenance,Nike,943.31,461.83,199,True,2025-05-25
+6,McDonald's Board Games 795,Toys,Board Games,McDonald's,441.48,180.44,172,False,2025-09-30
+7,HP Garden Tools 706,Home & Garden,Garden Tools,HP,980.91,549.54,464,True,2025-05-12
+8,HP Shoes 435,Clothing,Shoes,HP,868.18,394.6,133,True,2025-05-05
+9,Facebook Educational 358,Toys,Educational,Facebook,763.62,392.3,385,True,2025-05-26
+10,Valve Action Figures 170,Toys,Action Figures,Valve,61.56,42.2,114,True,2025-09-20
+11,Honda Laptops 584,Electronics,Laptops,Honda,840.84,493.07,122,True,2024-12-26
+12,Pepsi Water Sports 896,Sports,Water Sports,Pepsi,769.23,346.41,310,True,2024-12-20
+13,Apple Fiction 506,Books,Fiction,Apple,929.6,532.42,464,True,2025-05-03
+14,Coca-Cola Accessories 714,Clothing,Accessories,Coca-Cola,110.88,70.05,435,True,2025-10-08
+15,Valve Tablets 449,Electronics,Tablets,Valve,434.09,221.89,259,True,2025-09-19
+16,Canon Maintenance 824,Automotive,Maintenance,Canon,439.19,223.4,456,True,2025-06-15
+17,Blizzard Accessories 893,Automotive,Accessories,Blizzard,965.82,464.58,413,False,2025-07-25
+18,McDonald's Outdoor Toys 385,Toys,Outdoor Toys,McDonald's,329.08,155.87,478,False,2024-12-06
+19,Marvel Water Sports 599,Sports,Water Sports,Marvel,343.03,188.08,166,True,2025-01-24
+20,Facebook Hair Care 669,Beauty,Hair Care,Facebook,286.86,166.05,450,True,2025-03-13
+21,Coca-Cola Fitness 807,Sports,Fitness,Coca-Cola,722.87,395.1,388,False,2025-02-23
+22,Apple Outdoor Toys 413,Toys,Outdoor Toys,Apple,102.12,47.64,354,False,2025-02-24
+23,Blizzard Electronic Toys 460,Toys,Electronic Toys,Blizzard,350.32,244.87,281,False,2025-04-10
+24,Pepsi Textbooks 860,Books,Textbooks,Pepsi,238.23,146.84,161,True,2024-12-23
+25,EA Sports Outdoor 711,Sports,Outdoor,EA Sports,283.73,163.68,389,False,2025-07-18
+26,Starbucks Women's Apparel 646,Clothing,Women's Apparel,Starbucks,235.21,106.75,7,True,2025-10-20
+27,Sony Fiction 989,Books,Fiction,Sony,557.83,339.84,64,False,2025-09-14
+28,Starbucks Men's Apparel 358,Clothing,Men's Apparel,Starbucks,474.7,252.61,94,False,2024-11-18
+29,DC Comics Men's Apparel 255,Clothing,Men's Apparel,DC Comics,496.83,284.74,351,True,2024-11-19
+30,Coca-Cola Fiction 909,Books,Fiction,Coca-Cola,127.27,80.1,310,True,2025-08-24
+31,Fisher-Price Maintenance 682,Automotive,Maintenance,Fisher-Price,304.38,175.49,219,True,2025-03-28
+32,BMW Women's Apparel 665,Clothing,Women's Apparel,BMW,272.0,115.42,122,True,2025-01-19
+33,Lego Furniture 337,Home & Garden,Furniture,Lego,456.0,263.63,149,False,2024-11-08
+34,Adidas Children's Books 703,Books,Children's Books,Adidas,690.51,467.59,403,True,2025-09-08
+35,Valve Parts 173,Automotive,Parts,Valve,232.56,103.42,136,True,2025-01-03
+36,Starbucks Bathroom 512,Home & Garden,Bathroom,Starbucks,444.76,240.44,155,False,2025-10-16
+37,Microsoft Outdoor Toys 718,Toys,Outdoor Toys,Microsoft,602.06,401.47,376,False,2025-04-06
+38,Mercedes Smartphones 121,Electronics,Smartphones,Mercedes,962.29,626.25,294,False,2025-08-19
+39,EA Sports Laptops 699,Electronics,Laptops,EA Sports,523.77,279.0,142,False,2025-01-23
+40,EA Sports Action Figures 978,Toys,Action Figures,EA Sports,354.48,177.24,343,True,2024-12-15
+41,Ubisoft Fragrances 137,Beauty,Fragrances,Ubisoft,295.34,201.88,416,False,2025-07-31
+42,Pepsi Kids' Clothing 944,Clothing,Kids' Clothing,Pepsi,330.04,228.08,206,True,2025-07-13
+43,Sony Outdoor Toys 740,Toys,Outdoor Toys,Sony,195.71,99.53,387,False,2025-07-05
+44,McDonald's Laptops 596,Electronics,Laptops,McDonald's,553.73,375.6,224,True,2025-10-15
+45,Coca-Cola Gaming 517,Electronics,Gaming,Coca-Cola,712.68,351.51,7,True,2025-08-01
+46,Hasbro Fitness 833,Sports,Fitness,Hasbro,947.59,563.16,78,False,2025-07-05
+47,EA Sports Children's Books 492,Books,Children's Books,EA Sports,980.44,463.87,282,True,2025-01-05
+48,McDonald's Furniture 373,Home & Garden,Furniture,McDonald's,774.95,508.62,174,True,2025-07-09
+49,Ubisoft Textbooks 440,Books,Textbooks,Ubisoft,866.61,462.74,247,False,2025-04-17
+50,Honda Educational 976,Toys,Educational,Honda,980.97,462.67,196,False,2025-02-19
