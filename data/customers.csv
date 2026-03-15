@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,registration_date,city,state,country,age,gender
+1,John,Smith,john.smith@email.com,2022-01-15,New York,NY,USA,28,Male
+2,Sarah,Johnson,sarah.j@email.com,2022-02-20,Los Angeles,CA,USA,34,Female
+3,Michael,Brown,m.brown@email.com,2022-03-10,Chicago,IL,USA,42,Male
+4,Emily,Davis,emily.davis@email.com,2022-04-05,Houston,TX,USA,29,Female
+5,David,Wilson,d.wilson@email.com,2022-05-12,Phoenix,AZ,USA,35,Male
+6,Lisa,Miller,lisa.miller@email.com,2022-06-18,Philadelphia,PA,USA,31,Female
+7,Robert,Moore,robert.m@email.com,2022-07-22,San Antonio,TX,USA,45,Male
+8,Jennifer,Taylor,jen.taylor@email.com,2022-08-14,San Diego,CA,USA,27,Female
+9,William,Anderson,w.anderson@email.com,2022-09-03,Dallas,TX,USA,38,Male
+10,Jessica,Thomas,jessica.t@email.com,2022-10-11,San Jose,CA,USA,33,Female
+11,Christopher,Jackson,c.jackson@email.com,2022-11-25,Austin,TX,USA,41,Male
+12,Amanda,White,amanda.white@email.com,2022-12-07,Jacksonville,FL,USA,26,Female
+13,Matthew,Harris,matt.harris@email.com,2023-01-19,Fort Worth,TX,USA,39,Male
+14,Ashley,Martin,ashley.m@email.com,2023-02-14,Columbus,OH,USA,32,Female
+15,Anthony,Garcia,anthony.g@email.com,2023-03-28,Charlotte,NC,USA,44,Male
+16,Stephanie,Rodriguez,steph.r@email.com,2023-04-16,San Francisco,CA,USA,30,Female
+17,Joshua,Lewis,joshua.lewis@email.com,2023-05-21,Indianapolis,IN,USA,36,Male
+18,Michelle,Lee,michelle.lee@email.com,2023-06-09,Seattle,WA,USA,28,Female
+19,Daniel,Walker,daniel.w@email.com,2023-07-13,Denver,CO,USA,37,Male
+20,Kimberly,Hall,kim.hall@email.com,2023-08-05,Washington,DC,USA,43,Female

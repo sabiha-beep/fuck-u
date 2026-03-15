@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,brand,price,cost,supplier_id,launch_date,status
+1,iPhone 14 Pro,Electronics,Smartphones,Apple,999.99,650.00,101,2022-09-16,Active
+2,Samsung Galaxy S23,Electronics,Smartphones,Samsung,899.99,580.00,102,2023-02-01,Active
+3,MacBook Air M2,Electronics,Laptops,Apple,1199.99,780.00,101,2022-07-15,Active
+4,Dell XPS 13,Electronics,Laptops,Dell,1099.99,720.00,103,2022-05-10,Active
+5,Sony WH-1000XM4,Electronics,Headphones,Sony,349.99,180.00,104,2020-08-06,Active
+6,AirPods Pro 2nd Gen,Electronics,Headphones,Apple,249.99,120.00,101,2022-09-23,Active
+7,Nike Air Max 270,Clothing,Shoes,Nike,150.00,75.00,201,2018-02-01,Active
+8,Adidas Ultraboost 22,Clothing,Shoes,Adidas,180.00,90.00,202,2022-01-15,Active
+9,Levi's 501 Jeans,Clothing,Pants,Levi's,89.99,35.00,203,1873-05-20,Active
+10,North Face Jacket,Clothing,Outerwear,North Face,299.99,150.00,204,2022-10-01,Active
+11,Instant Pot Duo 7-in-1,Home & Kitchen,Appliances,Instant Pot,79.99,40.00,301,2010-10-01,Active
+12,Dyson V15 Detect,Home & Kitchen,Vacuum,Dyson,749.99,375.00,302,2021-03-24,Active
+13,KitchenAid Stand Mixer,Home & Kitchen,Appliances,KitchenAid,379.99,190.00,303,1919-01-01,Active
+14,Ninja Foodi Blender,Home & Kitchen,Appliances,Ninja,199.99,100.00,304,2020-06-15,Active
+15,Fitbit Charge 5,Electronics,Wearables,Fitbit,149.99,75.00,105,2021-08-25,Active
+16,Apple Watch Series 8,Electronics,Wearables,Apple,399.99,200.00,101,2022-09-16,Active
+17,Canon EOS R5,Electronics,Cameras,Canon,3899.99,2340.00,106,2020-07-09,Active
+18,GoPro Hero 11,Electronics,Cameras,GoPro,499.99,250.00,107,2022-09-14,Active
+19,PlayStation 5,Electronics,Gaming,Sony,499.99,400.00,104,2020-11-12,Active
+20,Xbox Series X,Electronics,Gaming,Microsoft,499.99,400.00,108,2020-11-10,Active
